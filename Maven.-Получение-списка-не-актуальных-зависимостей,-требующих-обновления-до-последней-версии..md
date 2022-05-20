@@ -2,3 +2,5 @@
 `mvn versions:display-dependency-updates`
 
 Полезно для актуализации версий подключенных dependences.
+
+Про обновление подключенных плагинов можно прочитать здесь - https://habr.com/ru/post/264505/ .
