@@ -1,3 +1,5 @@
+[Супер краткая инструкция](https://skillbox.ru/media/base/java_code_style_kak_pravilno_oformlyat_kod_java/).
+
 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
 [Руководство Google по форматированию кода на Java](https://habr.com/ru/post/513176/).
