@@ -1,1 +1,0 @@
-Welcome to my the Helpful notes!
